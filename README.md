@@ -1,6 +1,6 @@
 <img src="https://cdnl.iconscout.com/lottie/premium/thumb/programmer-6540746-5540750.gif" alt="Coding GIF">
 
-<h1 align="center">Hi 👋, I'm Shubhangi Tathe</h1>
+<h1 align="center">Hi 👋, I'm Shubhangi Tathe Lendghar</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shubhangi1617&label=Profile%20views&color=0e75b6&style=flat" alt="shubhangi1617" /> </p>
